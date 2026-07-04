@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kebab Daugava — svaigi grilēts kebabs Rīgā</title>
+<meta name="description" content="Kebab Daugava — svaigi grilēts donērs, šaurma un frī kartupeļi pie Daugavas krastiem Rīgā. Pasūti caur Bolt Food vai apmeklē mūs klātienē." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥙</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar__socials">
+      <a href="#" data-config-instagram aria-label="Instagram">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg>
+      </a>
+      <a href="#" data-config-facebook aria-label="Facebook">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 8.5h2V5.2c-.35-.05-1.55-.15-2.95-.15-2.92 0-4.92 1.78-4.92 5.05v2.7H6.5v3.7h2.63V22h3.75v-5.5h2.6l.4-3.7h-3V10.5c0-1.07.3-1.8 1.87-1.8Z" fill="currentColor"/></svg>
+      </a>
+    </div>
+    <p class="topbar__tagline" data-i18n="topbar_tagline">Svaigi grilēts kebabs pie Daugavas krastiem</p>
+    <div class="lang-switch" role="group" aria-label="Language switch">
+      <button type="button" class="lang-switch__btn" data-lang="lv">LV</button>
+      <button type="button" class="lang-switch__btn" data-lang="en">EN</button>
+      <button type="button" class="lang-switch__btn" data-lang="ru">RU</button>
+    </div>
+  </div>
+</div>
+
+<header class="site-header" data-site-header>
+  <div class="container">
+    <a href="#home" class="brand">Kebab <span class="brand__accent">Daugava</span></a>
+
+    <nav class="nav">
+      <ul class="nav__list" data-nav-menu>
+        <li><a href="#home" data-i18n="nav_home">Sākums</a></li>
+        <li><a href="#menu" data-i18n="nav_menu">Ēdienkarte</a></li>
+        <li><a href="#about" data-i18n="nav_about">Par mums</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Kontakti</a></li>
+      </ul>
+      <a class="btn btn--primary nav__cta" href="#" target="_blank" rel="noopener" data-bolt-link data-i18n="nav_order">Pasūtīt</a>
+      <button class="nav__toggle" type="button" data-nav-toggle aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="hero__content">
+      <div class="hero__brand">
+        <span class="hero__kicker" data-i18n="hero_kicker">Kebab</span>
+        <h1 class="hero__title" data-i18n="hero_title">Daugava</h1>
+      </div>
+      <p class="hero__tagline" data-i18n="hero_tagline">Sulīgs donērs, kraukšķīga frī un patiess Rīgas garšas piedzīvojums pie upes.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#" target="_blank" rel="noopener" data-bolt-link data-i18n="hero_cta_order">Pasūtīt Bolt Food</a>
+        <a class="btn btn--outline" href="#menu" data-i18n="hero_cta_menu">Skatīt ēdienkarti</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span data-i18n="hero_scroll">Ritini uz leju</span>
+      <span class="hero__scroll-dot"></span>
+    </div>
+  </section>
+
+  <section class="section" id="menu">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker" data-i18n="menu_kicker">Mūsu ēdienkarte</span>
+        <h2 class="section-title" data-i18n="menu_title">Ēdienkarte</h2>
+        <p class="section-subtitle" data-i18n="menu_subtitle">Katru dienu svaigi gatavots — no klasiskā donera līdz ģimenes komplektiem.</p>
+      </div>
+
+      <div class="menu-tabs" data-menu-tabs></div>
+      <div class="menu-grid" data-menu-grid></div>
+
+      <p class="menu-order-hint">
+        <span data-i18n="menu_order_hint">Pilnu ēdienkarti un piegādi meklē Bolt Food</span> —
+        <a href="#" target="_blank" rel="noopener" data-bolt-link>Bolt Food</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="about">
+    <div class="container about">
+      <div class="about__text">
+        <span class="section-kicker" data-i18n="about_kicker">Mūsu stāsts</span>
+        <h2 class="section-title" data-i18n="about_title">Kebabs ar skatu uz Daugavu</h2>
+        <p data-i18n="about_text">Kebab Daugava dzima no mīlestības pret īstu, godīgu ielas ēdienu.</p>
+
+        <div class="about__stats">
+          <div class="about__stat">
+            <span class="about__stat-num" data-i18n="about_stat_1_num">100%</span>
+            <span class="about__stat-label" data-i18n="about_stat_1_label">Svaiga gaļa katru dienu</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-num" data-i18n="about_stat_2_num">15+</span>
+            <span class="about__stat-label" data-i18n="about_stat_2_label">Ēdienkartes pozīciju</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-num" data-i18n="about_stat_3_num">7/7</span>
+            <span class="about__stat-label" data-i18n="about_stat_3_label">Dienas nedēļā atvērts</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about__media" aria-hidden="true">
+        <svg class="about__media-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 56 L52 12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          <ellipse cx="16" cy="46" rx="7" ry="5" transform="rotate(-45 16 46)" fill="currentColor" opacity="0.85"/>
+          <ellipse cx="26" cy="36" rx="7" ry="5" transform="rotate(-45 26 36)" fill="currentColor" opacity="0.7"/>
+          <ellipse cx="36" cy="26" rx="7" ry="5" transform="rotate(-45 36 26)" fill="currentColor" opacity="0.55"/>
+          <circle cx="50" cy="14" r="4" fill="currentColor"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker" data-i18n="contact_kicker">Atrodi mūs</span>
+        <h2 class="section-title" data-i18n="contact_title">Kontakti un atrašanās vieta</h2>
+      </div>
+
+      <div class="contact">
+        <div class="contact__map">
+          <iframe data-map-embed src="" title="Kebab Daugava location" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+
+        <div class="contact__panel">
+          <div class="contact__block">
+            <h3 data-i18n="location_title">Mūsu atrašanās vieta</h3>
+            <p data-config-address>Rīga, pie Daugavas krastmalas</p>
+            <p><a href="#" data-map-link target="_blank" rel="noopener" data-i18n="contact_view_map">Skatīt kartē</a></p>
+            <p class="contact__note" data-i18n="contact_address_note">Precīzu adresi drīzumā precizēsim.</p>
+          </div>
+
+          <div class="contact__block">
+            <h3 data-i18n="hours_title">Darba laiks</h3>
+            <p data-i18n="hours_weekdays">Pirmdiena – Piektdiena: 11:00 – 23:00</p>
+            <p data-i18n="hours_weekend">Sestdiena – Svētdiena: 12:00 – 00:00</p>
+          </div>
+
+          <div class="contact__block">
+            <h3 data-i18n="nav_contact">Kontakti</h3>
+            <p><span data-i18n="contact_phone_label">Tālrunis</span>: <a href="tel:" data-config-phone>+371 20 000 000</a></p>
+            <p><span data-i18n="contact_email_label">E-pasts</span>: <a href="mailto:" data-config-email>info@kebabdaugava.lv</a></p>
+          </div>
+
+          <div class="contact__socials">
+            <a href="#" data-config-instagram aria-label="Instagram">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg>
+            </a>
+            <a href="#" data-config-facebook aria-label="Facebook">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 8.5h2V5.2c-.35-.05-1.55-.15-2.95-.15-2.92 0-4.92 1.78-4.92 5.05v2.7H6.5v3.7h2.63V22h3.75v-5.5h2.6l.4-3.7h-3V10.5c0-1.07.3-1.8 1.87-1.8Z" fill="currentColor"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div>
+      <div class="footer__brand">Kebab <span class="brand__accent">Daugava</span></div>
+      <p class="footer__tagline" data-i18n="footer_tagline">Kebab Daugava — svaigi grilēts kebabs pie upes.</p>
+    </div>
+    <a class="btn btn--dark" href="#" target="_blank" rel="noopener" data-bolt-link data-i18n="footer_order">Pasūtīt Bolt Food</a>
+    <div class="footer__socials">
+      <a href="#" data-config-instagram aria-label="Instagram">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg>
+      </a>
+      <a href="#" data-config-facebook aria-label="Facebook">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 8.5h2V5.2c-.35-.05-1.55-.15-2.95-.15-2.92 0-4.92 1.78-4.92 5.05v2.7H6.5v3.7h2.63V22h3.75v-5.5h2.6l.4-3.7h-3V10.5c0-1.07.3-1.8 1.87-1.8Z" fill="currentColor"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    &copy; <span data-year>2026</span> Kebab Daugava. <span data-i18n="footer_rights">Visas tiesības aizsargātas.</span>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
